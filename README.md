@@ -94,3 +94,47 @@ indicadores_tecnicos (ticker_id, fecha)
 
 ## 👤Autora
 Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
+
+***
+📈 **¿Momentum fuerte… o señal de alerta?**
+
+Uno de los indicadores más usados en trading es el **RSI (Relative Strength Index)**.
+Pero cuando supera ciertos niveles, deja de ser solo momentum… y empieza a ser advertencia.
+
+👉 Analicé las acciones con **RSI > 70 en la fecha más reciente**, identificando posibles zonas de sobrecompra.
+
+💡 **Insight clave:**
+Los activos con RSI elevado muestran un fuerte impulso alcista…
+pero también aumentan la probabilidad de **correcciones o consolidaciones en el corto plazo**.
+
+---
+
+📊 **¿Qué medí?**
+
+* RSI de 14 períodos
+* Última fecha disponible (snapshot actual del mercado)
+* Ranking de acciones por nivel de sobrecompra
+
+---
+
+🧠 **¿Cómo interpretarlo?**
+
+* RSI > 70 → zona de **sobrecompra**
+* Momentum fuerte → posible continuación de tendencia
+* Pero también → mayor riesgo de reversión
+
+---
+
+⚡ **¿Por qué importa?**
+
+Porque el mismo indicador puede usarse de dos formas:
+
+* Estrategias de **continuación de tendencia** (*trend-following*)
+* Estrategias de **mean reversion** (apostando a correcciones)
+
+---
+
+📌 Pregunta abierta:
+¿Usan el RSI como señal de entrada… o como señal de salida?
+
+#Trading #QuantFinance #DataScience #StockMarket #RSI #TechnicalAnalysis #SQL #Analytics
